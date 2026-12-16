@@ -1,6 +1,6 @@
 def ft_water_reminder():
-    water_reminder=int(input("Days sins last watering: "))
+    water_reminder = int(input("Days since last watering: "))
     if water_reminder > 2:
         print("Water the plants!")
-    else :
+    else:
         print("Plants are fine")
